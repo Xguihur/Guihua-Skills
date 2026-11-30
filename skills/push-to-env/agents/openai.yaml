@@ -1,0 +1,4 @@
+interface:
+  display_name: "前后端合并推送"
+  short_description: "将前后端同名功能分支合入指定环境，解决冲突并轻量校验后直接推送"
+  default_prompt: "使用 $push-to-env 将前后端的 feature/example 分支合并到测试环境并推送。"

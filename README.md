@@ -7,6 +7,7 @@
 | Skill | 用途 |
 | --- | --- |
 | [spec-workflow](skills/spec-workflow/SKILL.md) | 新需求与 bug 修复默认先制定 spec，明确行为/接口契约、按风险选择的验证范围及停止条件 |
+| [push-to-env](skills/push-to-env/SKILL.md) | 将前后端同名功能分支合入测试、预生产或线上，解决冲突并轻量编译后直接推送 |
 | [zentao-my-bugs](skills/zentao-my-bugs/SKILL.md) | 查询指派给我、由我解决或由我创建的禅道 Bug，支持日期筛选和详情操作记录 |
 | [work-review](skills/work-review/SKILL.md) | 汇总 Logseq 日记、禅道、GitLab 和 Obsidian 工作记录，生成并归档个人日、周或月度复盘 |
 
@@ -17,6 +18,8 @@
 可显式调用 `$spec-workflow`。该 skill 也允许自动匹配需求规划和 bug 修复请求；自动选择取决于宿主环境，若项目需要固定执行约定，可在项目指令中引用它。
 
 Codex 和 OMP 可以共用 `~/.agents/skills/`。安装 `zentao-my-bugs` 时，将该目录下的同名入口链接到仓库中的 `skills/zentao-my-bugs`，以便技能和本机配置使用同一处文件。配置与登录步骤见技能说明。
+
+安装 `push-to-env` 时，将 `~/.agents/skills/push-to-env` 链接到仓库中的 `skills/push-to-env`。将[配置示例](skills/push-to-env/references/config.example.json)复制成该 skill 目录下的 `push-to-env.local.json`，填写前后端仓库路径。可说「把前后端的 feature/xxx 分支合并到预生产并推送」。需要的提交使用中文，校验默认每端最多编译 180 秒，不跑全量测试。具体边界见 [SKILL.md](skills/push-to-env/SKILL.md)。
 
 安装 `work-review` 时，将 `~/.agents/skills/work-review` 链接到仓库中的 `skills/work-review`。将[配置示例](skills/work-review/config.example.json)复制成同目录的 `work-review.local.json`，填写 vault 绝对路径及各子目录的相对路径。`chatNotesDirectory` 可设为 `null`。接入 Logseq DB 日记时，在 Chatbot 运行环境安装 `logseq` CLI，配置根目录和图谱名。没有 Logseq 时可省略 `logseq`。可用「复盘今天」或「复盘上周」起草，再用「归档这次复盘」保存。
 

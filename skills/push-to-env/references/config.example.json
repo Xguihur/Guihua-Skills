@@ -1,0 +1,12 @@
+{
+  "frontend": {
+    "path": "<frontend-repository-absolute-path>",
+    "remote": "origin"
+  },
+  "backend": {
+    "path": "<backend-repository-absolute-path>",
+    "remote": "origin"
+  },
+  "pushOrder": ["backend", "frontend"],
+  "compileTimeoutSeconds": 180
+}
