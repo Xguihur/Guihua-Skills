@@ -6,7 +6,7 @@
 
 | Skill | 用途 |
 | --- | --- |
-| [spec-workflow](skills/spec-workflow/SKILL.md) | 新需求与 bug 修复默认先制定 spec，明确行为/接口契约、按风险选择的验证范围及停止条件 |
+| [spec-workflow](skills/spec-workflow/SKILL.md) | 新需求与 bug 修复先制定 spec，默认关闭全项目类型检查，复用已有基线并禁止失配后自动补跑 |
 | [push-to-env](skills/push-to-env/SKILL.md) | 将前后端同名功能分支合入测试、预生产或线上，解决冲突并轻量编译后直接推送 |
 | [zentao-my-bugs](skills/zentao-my-bugs/SKILL.md) | 查询指派给我、由我解决或由我创建的禅道 Bug，支持日期筛选和详情操作记录 |
 | [work-review](skills/work-review/SKILL.md) | 汇总 Logseq 日记、禅道、GitLab 和 Obsidian 工作记录，生成并归档个人日、周或月度复盘 |

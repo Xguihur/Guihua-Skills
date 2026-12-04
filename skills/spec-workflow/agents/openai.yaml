@@ -1,6 +1,6 @@
 interface:
   display_name: "Spec 工作流"
-  short_description: "需求与修复先写 spec，明确行为契约、按风险验证的范围及停止条件"
-  default_prompt: "使用 $spec-workflow 核查当前需求并先输出包含契约、验收、必跑检查、扩大检查条件及停止条件的 spec。"
+  short_description: "需求先写 spec，按行为风险验证，默认关闭全量类型检查并禁止基线失配补跑"
+  default_prompt: "使用 $spec-workflow 核查需求并先输出含契约、验收及最小充分验证的 spec，默认不安排全项目类型检查，必要例外写明单次成本与上限，复用已有基线并禁止失配后自动补跑。"
 policy:
   allow_implicit_invocation: true
